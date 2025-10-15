@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+    <style>
+        .logout-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: rgb(199, 42, 66);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+    background-color: #84c7a8;
+}
+        body {
+            background-color: wheat;
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        
+        h1 {
+            text-align: center;
+            color:black;
+            margin-top: 80px; /* To prevent overlap with back button */
+        }
+
+        .flex-wrapper {
+            display: flex;
+            justify-content: space-around; /* Space between left and right */
+            flex-wrap: wrap;
+            padding: 40px;
+        }
+
+        .image-container {
+            width: 300px;
+            padding: 5px;
+            color: wheat;
+            background-color: black;
+            border: 2px solid #ccc;
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+            text-align: center;
+            margin: 10px;
+        }
+
+        .image-container img {
+            height: 400px;
+            width: 300px;
+            display: block;
+            margin: 0 auto;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<h1>Art Forms</h1>
+<button onclick="history.back()" class="logout-button"><a href="login.html">LogOut</a></button>
+    <div class="flex-wrapper">
+        <div class="image-container">
+            <a href="art1.html">
+                <img src="kathakalli.jpg" alt="Kathakali" />
+            </a>
+            <h3>Kathakali</h3>
+        </div>
+
+        <!-- Right container -->
+        <div class="image-container">
+            <a href="art2.html">
+                <img src="Mohiniyattam.jpg" alt="Mohiniyattam" />
+            </a>
+            <h3>Mohiniyattam</h3>
+        </div>
+    </div>
+
+</body>
+</html>
